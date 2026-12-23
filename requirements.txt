@@ -3,3 +3,4 @@ uvicorn[standard]
 mangum
 numpy==1.26.4
 spacy
+thinc>=8.3.12,<8.3.14  # 8.3.14 y 10.x no publican rueda para la imagen Lambda (glibc 2.26) y compilan numpy 2 desde fuente
